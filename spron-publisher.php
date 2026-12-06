@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Spron Publisher
+ * Plugin Name: Spron
  * Description: Receives finished articles from Spron and saves them as WordPress posts.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Author: Spron
  * Author URI: https://spron.ai/
  * Requires at least: 6.0
